@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats PowerISO Paid sends to other tools.
 
-[![Download PowerISO Paid](https://img.shields.io/badge/Download-PowerISO_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download PowerISO Paid](https://img.shields.io/badge/Download-PowerISO_Paid-blueviolet)](https://jeneeconnondobiny.github.io/.github/PowerISO-Paid)
 
 ---
 
